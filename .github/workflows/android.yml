@@ -17,9 +17,8 @@ jobs:
 
       - name: Extract ZIP
         run: |
-          unzip -o AutoDeco-Hell-Procedural-v0.2.0.zip
+          unzip -o AutoDeco-Hell-Selected-v0.4.0.zip
           sed -i 's/"geode": "v6.0.0"/"geode": "6.0.0"/' AutoDeco/mod.json
-
 
       - name: Compile Geode mod
         id: build
